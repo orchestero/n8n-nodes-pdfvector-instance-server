@@ -260,6 +260,8 @@ export class PdfVectorV2 implements INodeType {
 				const headers: IDataObject = {
 					'Content-Type': 'application/json',
 					Authorization: `Bearer ${credentials.apiKey as string}`,
+					// Server-side attribution only (instance api_usage.source = n8n); the node sends no telemetry.
+					'x-pdfvector-source': 'n8n',
 				};
 
 				if (documentId) {

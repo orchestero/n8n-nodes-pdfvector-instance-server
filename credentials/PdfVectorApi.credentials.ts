@@ -37,6 +37,7 @@ export class PdfVectorApi implements ICredentialType {
 		properties: {
 			headers: {
 				Authorization: '={{"Bearer " + $credentials.apiKey}}',
+				'x-pdfvector-source': 'n8n',
 			},
 		},
 	};
